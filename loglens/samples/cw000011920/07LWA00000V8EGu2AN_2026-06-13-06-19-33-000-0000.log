@@ -1,0 +1,96 @@
+﻿[1m67.0 APEX_CODE,FINEST;APEX_PROFILING,FINEST;CALLOUT,FINEST;DATA_ACCESS,NONE;DB,FINEST;NBA,INFO;SYSTEM,DEBUG;VALIDATION,INFO;VISUALFORCE,FINER;WAVE,INFO;WORKFLOW,FINER[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m320209[39m)[1m[32m|USER_INFO|[39m[22m[EXTERNAL]|005WA00000Q73C9|cw000011920@[94mups.com.scs.dev[39m|(GMT-[94m04[39m:[94m00[39m) Eastern Daylight Time (America/New_York)|GMT-[94m04[39m:[94m00[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m420332[39m)|EXECUTION_STARTED
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m431050[39m)|CODE_UNIT_STARTED|[EXTERNAL]|apex://GFFCRM_GlobalBannerController/ACTION$getBanners
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m2475315[39m)|CODE_UNIT_STARTED|[EXTERNAL]|01pD600000TJZCF|[94mGFFCRM_GlobalBannerController.getBanners[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m2801034[39m)|HEAP_ALLOCATE|[[94m95[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m2946902[39m)|HEAP_ALLOCATE|[[94m100[39m]|Bytes:[94m152[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m2965577[39m)|HEAP_ALLOCATE|[[94m417[39m]|Bytes:[94m408[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m2987037[39m)|HEAP_ALLOCATE|[[94m430[39m]|Bytes:[94m408[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3033602[39m)|HEAP_ALLOCATE|[[94m317[39m]|Bytes:[94m6[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3118840[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3129728[39m)[34m|METHOD_ENTRY|[39m[[94m1[39m]|01pD600000TJZCF|[94mGFFCRM_GlobalBannerController.GFFCRM_GlobalBannerController[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3137926[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3148738[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3194349[39m)|HEAP_ALLOCATE|[[94m68[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3231597[39m)|HEAP_ALLOCATE|[[94m74[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3240802[39m)|HEAP_ALLOCATE|[[94m82[39m]|Bytes:[94m7[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3277493[39m)|SYSTEM_MODE_ENTER|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3552600[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3571931[39m)|SYSTEM_MODE_EXIT|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3590010[39m)[34m|METHOD_EXIT|[39m[[94m1[39m]|GFFCRM_GlobalBannerController
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3600571[39m)|SYSTEM_MODE_ENTER|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3605761[39m)|HEAP_ALLOCATE|[[94m4[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3858364[39m)|STATEMENT_EXECUTE|[[94m3[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3859706[39m)|STATEMENT_EXECUTE|[[94m4[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3862588[39m)|HEAP_ALLOCATE|[[94m4[39m]|Bytes:[94m90[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3909703[39m)|HEAP_ALLOCATE|[[94m4[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m5433253[39m)[1m[33m|SOQL_EXECUTE_BEGIN|[39m[22m[[94m4[39m]|Aggregations:[94m0[39m|SELECT Id, Content__c, Type__c FROM Global_Banner__c ORDER BY CreatedDate DESC NULLS FIRST
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m5459516[39m)|LIMIT_USAGE|[[94m4[39m]|SOQL|[94m1[39m|[94m100[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m5464820[39m)|LIMIT_USAGE|[[94m4[39m]|AGGS|[94m0[39m|[94m300[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11157203[39m)[1m[33m|SOQL_EXECUTE_EXPLAIN|[39m[22m[[94m4[39m]|TableScan on Global_Banner__c : [], cardinality: [94m4[39m, sobjectCardinality: [94m4[39m, relativeCost [94m3[39m.[94m6[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11175040[39m)[1m[33m|SOQL_EXECUTE_END|[39m[22m[[94m4[39m]|Rows:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11194725[39m)|LIMIT_USAGE|[[94m4[39m][1m[33m|SOQL_ROWS|[39m[22m[94m4[39m|[94m50000[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11206638[39m)|HEAP_ALLOCATE|[[94m4[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11223313[39m)|HEAP_ALLOCATE|[[94m4[39m]|Bytes:[94m450[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11363826[39m)|HEAP_ALLOCATE|[[94m4[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11385762[39m)|SYSTEM_MODE_EXIT|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12056200[39m)|CUMULATIVE_LIMIT_USAGE
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12056200[39m)|LIMIT_USAGE_FOR_NS|(default)|
+  Number of SOQL queries: [94m1[39m out of [94m100[39m
+  Number of query rows: [94m4[39m out of [94m50000[39m
+  Number of SOSL queries: [94m0[39m out of [94m20[39m
+  Number of DML statements: [94m0[39m out of [94m150[39m
+  Number of Publish Immediate DML: [94m0[39m out of [94m150[39m
+  Number of DML rows: [94m0[39m out of [94m10000[39m
+  Maximum CPU time: [94m0[39m out of [94m10000[39m
+  Maximum heap size: [94m0[39m out of [94m6000000[39m
+  Number of callouts: [94m0[39m out of [94m100[39m
+  Number of Email Invocations: [94m0[39m out of [94m10[39m
+  Number of future calls: [94m0[39m out of [94m50[39m
+  Number of queueable jobs added to the queue: [94m0[39m out of [94m50[39m
+  Number of Mobile Apex push calls: [94m0[39m out of [94m10[39m
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12056200[39m)|TOTAL_EMAIL_RECIPIENTS_QUEUED|[94m0[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12056200[39m)|STATIC_VARIABLE_LIST|
+  int:BYTES:[94m0[39m
+  int:BYTES:[94m0[39m
+  byte[]:DigitOnes:[94m0[39m
+  byte[]:DigitTens:[94m0[39m
+  Boolean:FALSE:[94m0[39m
+  int:MAX_EXPONENT:[94m0[39m
+  double:MAX_VALUE:[94m0[39m
+  int:MAX_VALUE:[94m0[39m
+  int:MIN_EXPONENT:[94m0[39m
+  double:MIN_NORMAL:[94m0[39m
+  double:MIN_VALUE:[94m0[39m
+  int:MIN_VALUE:[94m0[39m
+  double:NEGATIVE_INFINITY:[94m0[39m
+  double:NaN:[94m0[39m
+  double:POSITIVE_INFINITY:[94m0[39m
+  int:PRECISION:[94m0[39m
+  int:SIZE:[94m0[39m
+  int:SIZE:[94m0[39m
+  Boolean:TRUE:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  char[]:digits:[94m0[39m
+  long:serialVersionUID:[94m0[39m
+  long:serialVersionUID:[94m0[39m
+  long:serialVersionUID:[94m0[39m
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12056200[39m)|CUMULATIVE_LIMIT_USAGE_END
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m12944354[39m)|CODE_UNIT_FINISHED|[94mGFFCRM_GlobalBannerController.getBanners[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12974270[39m)|CUMULATIVE_PROFILING_BEGIN
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12974270[39m)|CUMULATIVE_PROFILING|SOQL operations|
+[94mClass.GFFCRM_GlobalBannerController.getBanners[39m: line [94m4[39m, column [94m1[39m: [SELECT Id, Content__c, Type__c FROM Global_Banner__c ORDER BY CreatedDate DESC]: executed [94m1[39m time in [94m7[39m ms
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12974270[39m)|CUMULATIVE_PROFILING|No profiling information for SOSL operations
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12974270[39m)|CUMULATIVE_PROFILING|No profiling information for DML operations
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12974270[39m)|CUMULATIVE_PROFILING|method invocations|
+External entry point: public static List<Global_Banner__c> getBanners(): executed [94m1[39m time in [94m9[39m ms
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m12[39m ([94m12974270[39m)|CUMULATIVE_PROFILING_END
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m13357558[39m)|CODE_UNIT_FINISHED|apex://GFFCRM_GlobalBannerController/ACTION$getBanners
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m13375179[39m)|EXECUTION_FINISHED
+

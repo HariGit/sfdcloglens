@@ -1,0 +1,51 @@
+66.0 APEX_CODE,FINEST;APEX_PROFILING,INFO;CALLOUT,INFO;DB,FINEST;NBA,INFO;SYSTEM,DEBUG;VALIDATION,INFO;VISUALFORCE,INFO;WAVE,INFO;WORKFLOW,INFO
+15:42:10.0 (1000000)|EXECUTION_STARTED
+15:42:10.0 (1200000)|CODE_UNIT_STARTED|[EXTERNAL]|01p3h00000ABCDxAAH|AccountChangeTrigger on Account trigger event AfterUpdate
+15:42:10.0 (1500000)|METHOD_ENTRY|[1]|01p3h00000ABCDx|BondTriggerHandler.handleAfterUpdate()
+15:42:10.0 (1800000)|SOQL_EXECUTE_BEGIN|[12]|Aggregations:0|SELECT Id, Name, OwnerId FROM Account WHERE Id IN :accountIds
+15:42:10.0 (4200000)|SOQL_EXECUTE_END|[12]|Rows:50
+15:42:10.0 (4500000)|METHOD_ENTRY|[20]|a01|AccountController.enrichAccounts(List<Account>)
+15:42:10.0 (4700000)|HEAP_ALLOCATE|[20]|Bytes:2048
+15:42:10.0 (5000000)|METHOD_ENTRY|[34]|a02|CaseValidator.validate(Account)
+15:42:10.0 (5200000)|SOQL_EXECUTE_BEGIN|[36]|Aggregations:0|SELECT Id FROM Case WHERE AccountId = :acc.Id
+15:42:10.0 (6900000)|SOQL_EXECUTE_END|[36]|Rows:3
+15:42:10.0 (7000000)|METHOD_EXIT|[34]|a02|CaseValidator.validate(Account)
+15:42:10.0 (7100000)|SOQL_EXECUTE_BEGIN|[36]|Aggregations:0|SELECT Id FROM Case WHERE AccountId = :acc.Id
+15:42:10.0 (8700000)|SOQL_EXECUTE_END|[36]|Rows:2
+15:42:10.0 (8800000)|SOQL_EXECUTE_BEGIN|[36]|Aggregations:0|SELECT Id FROM Case WHERE AccountId = :acc.Id
+15:42:10.0 (10300000)|SOQL_EXECUTE_END|[36]|Rows:5
+15:42:10.0 (10400000)|SOQL_EXECUTE_BEGIN|[36]|Aggregations:0|SELECT Id FROM Case WHERE AccountId = :acc.Id
+15:42:10.0 (12000000)|SOQL_EXECUTE_END|[36]|Rows:1
+15:42:10.0 (12100000)|SOQL_EXECUTE_BEGIN|[36]|Aggregations:0|SELECT Id FROM Case WHERE AccountId = :acc.Id
+15:42:10.0 (13800000)|SOQL_EXECUTE_END|[36]|Rows:4
+15:42:10.0 (13900000)|SOQL_EXECUTE_BEGIN|[36]|Aggregations:0|SELECT Id FROM Case WHERE AccountId = :acc.Id
+15:42:10.0 (15500000)|SOQL_EXECUTE_END|[36]|Rows:0
+15:42:10.0 (15700000)|USER_DEBUG|[40]|DEBUG|Enriched 50 accounts; cases evaluated
+15:42:10.0 (16000000)|METHOD_ENTRY|[55]|a03|CostCenterController.recalc(List<Account>)
+15:42:10.0 (16200000)|DML_BEGIN|[60]|Op:Update|Type:Account|Rows:50
+15:42:10.0 (24500000)|DML_END|[60]
+15:42:10.0 (24700000)|METHOD_EXIT|[55]|a03|CostCenterController.recalc(List<Account>)
+15:42:10.0 (24900000)|METHOD_ENTRY|[70]|a04|CRM_AccountController.notifyOwners(List<Account>)
+15:42:10.0 (25100000)|CALLOUT_REQUEST|[78]|System.HttpRequest[Endpoint=https://api.example.com/notify, Method=POST]
+15:42:10.0 (61300000)|CALLOUT_RESPONSE|[78]|System.HttpResponse[Status=OK, StatusCode=200]
+15:42:10.0 (61500000)|METHOD_EXIT|[70]|a04|CRM_AccountController.notifyOwners(List<Account>)
+15:42:10.0 (61700000)|METHOD_ENTRY|[90]|a05|BondRenewalController.queueRenewals(List<Account>)
+15:42:10.0 (61900000)|EXCEPTION_THROWN|[95]|System.NullPointerException: Attempt to de-reference a null object
+15:42:10.0 (62000000)|METHOD_EXIT|[90]|a05|BondRenewalController.queueRenewals(List<Account>)
+15:42:10.0 (62100000)|METHOD_EXIT|[20]|a01|AccountController.enrichAccounts(List<Account>)
+15:42:10.0 (62300000)|FATAL_ERROR|System.NullPointerException: Attempt to de-reference a null object
+Class.BondRenewalController.queueRenewals: line 95, column 1
+Class.AccountController.enrichAccounts: line 70, column 1
+Trigger.AccountChangeTrigger: line 1, column 1
+15:42:10.0 (62500000)|METHOD_EXIT|[1]|01p3h00000ABCDx|BondTriggerHandler.handleAfterUpdate()
+15:42:10.0 (62700000)|CUMULATIVE_LIMIT_USAGE
+15:42:10.0 (62700000)|LIMIT_USAGE_FOR_NS|(default)|
+  Number of SOQL queries: 7 out of 100
+  Number of query rows: 65 out of 50000
+  Number of DML statements: 1 out of 150
+  Number of DML rows: 50 out of 10000
+  Maximum CPU time: 4200 out of 10000
+  Maximum heap size: 18432 out of 6000000
+15:42:10.0 (62800000)|CUMULATIVE_LIMIT_USAGE_END
+15:42:10.0 (63000000)|CODE_UNIT_FINISHED|AccountChangeTrigger on Account trigger event AfterUpdate
+15:42:10.0 (63200000)|EXECUTION_FINISHED

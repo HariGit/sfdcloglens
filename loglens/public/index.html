@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apex LogLens</title>
+  <link rel="stylesheet" href="/styles.css?v=16" />
+</head>
+<body>
+  <div class="tabbar">
+    <div class="tab active" data-view="main"><span class="ico">&#11041;</span> Graph &amp; Flow</div>
+    <div class="tab" data-view="callouts"><span class="ico">&#9729;</span> Callouts <span id="coCount" class="tabcount"></span></div>
+    <div class="grow"></div>
+    <div class="tools">
+      <span class="chip" id="projectChip"><span class="dot"></span> project…</span>
+      <span class="chip" id="sfChip"><span class="dot"></span> sf CLI…</span>
+      <input type="file" id="fileInput" accept=".log,.txt" class="hidden" />
+      <button class="primary sm" id="openBtn">Load Log</button>
+      <button class="sm" id="clearBtn">Clear</button>
+    </div>
+  </div>
+
+  <div class="metastrip" id="metastrip">
+    <span class="title" id="logName">No log loaded</span>
+    <span class="stat"><b id="mNodes">0</b> nodes</span>
+    <span class="stat"><b id="mTime">0</b> ms</span>
+    <span class="stat"><b id="mSoql">0</b> SOQL</span>
+    <span class="stat"><b id="mDml">0</b> DML</span>
+    <span class="stat"><b id="mExc">0</b> exceptions</span>
+    <span class="grow"></span>
+    <span class="searchbox"><input type="text" id="search" placeholder="Search class / method…" /></span>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-sec">
+        <div class="side-title">Execution steps</div>
+        <div id="stepsBody" class="steps mini">Load a log to see ordered steps.</div>
+      </div>
+      <div class="side-sec">
+        <div class="side-title">Node Detail</div>
+        <div id="detailEmpty" class="mini">Select a node in the graph or flow to inspect its class, methods, timing and source.</div>
+        <div id="detailBody" class="hidden">
+          <div class="detail-name" id="dName">—</div>
+          <div class="detail-sub" id="dSub"></div>
+          <div class="kv" id="dKv"></div>
+        </div>
+      </div>
+      <div class="side-sec hidden" id="varsSec">
+        <div class="side-title" id="varsTitle">Methods on this node</div>
+        <div id="varsBody"></div>
+      </div>
+      <div class="side-sec hidden" id="srcSec">
+        <div class="side-title">Source</div>
+        <div id="srcStatus" class="src-status"></div>
+        <div id="srcCode"></div>
+      </div>
+      <div class="side-sec hidden" id="rawSec">
+        <div class="side-title">Raw log lines</div>
+        <div class="raw" id="rawBody"></div>
+      </div>
+    </aside>
+
+    <div class="vsplit" id="sbSplit" title="Drag to resize"></div>
+
+    <div class="right">
+      <div class="view active" id="view-graph" style="flex-direction:row">
+        <div class="pane graph" style="flex:1;min-width:0;border-bottom:none">
+          <div class="pane-head">
+            <span class="name">Execution Graph</span>
+            <span class="crumb" id="graphCrumb">— component &amp; class call map —</span>
+            <span class="grow"></span>
+            <button class="sm" id="playBtn">Play</button>
+            <button class="sm" id="replayBtn">Reset</button>
+            <span class="crumb" id="playLabel" style="min-width:40px;text-align:center">0 / 0</span>
+            <button class="sm on" id="layoutBtn">Layered</button>
+            <div class="zoomctl">
+              <button id="gZoomOut">&#8722;</button><button id="gZoomReset">&#10530;</button><button id="gZoomIn">+</button>
+            </div>
+          </div>
+          <div class="legend">
+            <span><i class="fill-lwc" style="background:#20406e"></i>LWC / entry</span>
+            <span><i style="background:#1d3a26"></i>Apex class</span>
+            <span><i style="background:#3a2030"></i>trigger</span>
+            <span><i style="background:#3a1c1c"></i>error</span>
+          </div>
+          <div class="pane-body" id="graphBody">
+            <svg class="canvas" id="graphSvg"></svg>
+            <div class="empty" id="graphEmpty">
+              <div class="dropzone" id="dropzone">
+                <h2>Drop an Apex debug log here</h2>
+                <div>or click <b>Load Log</b>. LogLens maps the run as <b>LWC &rarr; class &rarr; method &rarr; method</b>.</div>
+                <div class="mini" style="margin-top:12px">Color-coded logs from <code>sf</code> are cleaned automatically. Salesforce platform/system classes are excluded.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="vsplit" id="gfSplit" title="Drag to resize"></div>
+
+        <div class="pane flow" style="flex:1;min-width:0">
+          <div class="pane-head">
+            <span class="name">Execution Flow</span>
+            <span class="crumb" id="flowCrumb">LWC &rarr; Class &rarr; method &rarr; method</span>
+            <span class="grow"></span>
+            <div class="zoomctl">
+              <button id="fZoomOut">&#8722;</button><button id="fZoomReset">&#10530;</button><button id="fZoomIn">+</button>
+            </div>
+          </div>
+          <div class="pane-body" id="flowBody"></div>
+        </div>
+      </div>
+      <div class="view" id="view-callouts"><div class="callouts-wrap" id="calloutsBody"></div></div>
+    </div>
+  </div>
+
+  <script src="/app.js?v=16"></script>
+</body>
+</html>

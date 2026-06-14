@@ -1,0 +1,18 @@
+# dependencies / build artifacts
+**/node_modules/
+*.vsix
+
+# logs & runtime
+loglens-server.log
+**/loglens-server.log
+
+# real downloaded Salesforce debug logs (may contain endpoints / credential ids)
+loglens/samples/07LWA*.log
+
+# Salesforce org source (proprietary) and CLI state
+/scsdev/
+/.sfdx/
+
+# OS / editor
+.DS_Store
+Thumbs.db

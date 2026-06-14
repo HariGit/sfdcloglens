@@ -1,0 +1,677 @@
+﻿[1m67.0 APEX_CODE,FINEST;APEX_PROFILING,FINEST;CALLOUT,FINEST;DATA_ACCESS,NONE;DB,FINEST;NBA,INFO;SYSTEM,DEBUG;VALIDATION,INFO;VISUALFORCE,FINER;WAVE,INFO;WORKFLOW,FINER[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m224342[39m)[1m[32m|USER_INFO|[39m[22m[EXTERNAL]|005WA00000Q73C9|cw000011920@[94mups.com.scs.dev[39m|(GMT-[94m04[39m:[94m00[39m) Eastern Daylight Time (America/New_York)|GMT-[94m04[39m:[94m00[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m308519[39m)|EXECUTION_STARTED
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m316272[39m)|CODE_UNIT_STARTED|[EXTERNAL]|apex://CRM_AccountController/ACTION$getAccountList
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m3542495[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m4598284[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m6795556[39m)|CODE_UNIT_STARTED|[EXTERNAL]|01pD600000QKlEz|[94mCRM_AccountController.getAccountList[39m(String, String, List<String>, String, Boolean, List<String>, Integer, Integer, String, Boolean, Boolean)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m6972773[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m18[39m]|[94mCRM_AccountController.CONTENT_TYPE[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m6985408[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m17[39m]|[94mCRM_AccountController.TIMEOUT_MS[39m|Integer|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7133597[39m)|HEAP_ALLOCATE|[[94m95[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7178942[39m)|HEAP_ALLOCATE|[[94m100[39m]|Bytes:[94m152[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7194810[39m)|HEAP_ALLOCATE|[[94m417[39m]|Bytes:[94m408[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7205320[39m)|HEAP_ALLOCATE|[[94m430[39m]|Bytes:[94m408[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7224594[39m)|HEAP_ALLOCATE|[[94m317[39m]|Bytes:[94m6[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7235254[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m29[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7239436[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m13[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7241231[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m31[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7301379[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[EXTERNAL]|[94mCRM_AccountController.CONTENT_TYPE[39m|[1m[31m"application/json; ch ([94m11[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7312928[39m)[34m|METHOD_ENTRY|[39m[[94m16[39m]|01pD600000QKlEz|[94mCRM_AccountController.CRM_AccountController[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7316578[39m)|STATEMENT_EXECUTE|[[94m16[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7321322[39m)|STATEMENT_EXECUTE|[[94m16[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7322427[39m)|STATEMENT_EXECUTE|[[94m17[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7329362[39m)|HEAP_ALLOCATE|[[94m17[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7338049[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m17[39m]|[94mCRM_AccountController.TIMEOUT_MS[39m|[94m30000[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7342447[39m)[34m|METHOD_EXIT|[39m[[94m16[39m]|CRM_AccountController
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7345954[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7379318[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7543124[39m)|HEAP_ALLOCATE|[[94m68[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7569212[39m)|HEAP_ALLOCATE|[[94m74[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7574090[39m)|HEAP_ALLOCATE|[[94m82[39m]|Bytes:[94m7[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7581437[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7589308[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7591385[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m8[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7592724[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m8[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7594778[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7596342[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7601341[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|text|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7607283[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|text|[1m[31m"test"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7609356[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|status|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7613199[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|status|[94mnull[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7615442[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|products|List<String>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7628928[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|products|[]|0x7bd4f921
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7631638[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|country|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7635168[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|country|[94mnull[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7637677[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|hideLostCustomers|Boolean|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7641888[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|hideLostCustomers|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7643972[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|roles|List<String>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7647708[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|roles|[]|0xf39849a
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7650171[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|pageIndex|Integer|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7654363[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|pageIndex|[94m0[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7656338[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|pageSize|Integer|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7660073[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|pageSize|[94m10[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7661875[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|sortColumn|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7665923[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|sortColumn|[1m[31m""[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7667751[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|sortAscending|Boolean|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7671041[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|sortAscending|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7673013[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m73[39m]|favoritesOnly|Boolean|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7676574[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m73[39m]|favoritesOnly|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7683261[39m)|STATEMENT_EXECUTE|[[94m73[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m7684361[39m)|STATEMENT_EXECUTE|[[94m74[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10915804[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m11[39m]|[94mSCS_JWTAuthentication.alg[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10928513[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m4[39m]|[94mSCS_JWTAuthentication.aud[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10932072[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m12[39m]|[94mSCS_JWTAuthentication.certificateName[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10935499[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m16[39m]|[94mSCS_JWTAuthentication.clientAssertionType[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10938807[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m8[39m]|[94mSCS_JWTAuthentication.exp[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10941992[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m15[39m]|[94mSCS_JWTAuthentication.grantType[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10945275[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m7[39m]|[94mSCS_JWTAuthentication.iss[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10948402[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m5[39m]|[94mSCS_JWTAuthentication.scope[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10951777[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m6[39m]|[94mSCS_JWTAuthentication.sub[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10955117[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m10[39m]|[94mSCS_JWTAuthentication.typ[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10962752[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m9[39m]|[94mSCS_JWTAuthentication.x5t[39m|String|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m10978299[39m)|HEAP_ALLOCATE|[[94m74[39m]|Bytes:[94m17[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11011730[39m)[34m|METHOD_ENTRY|[39m[[94m1[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.SCS_JWTAuthentication[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11015535[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11019018[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11024364[39m)[34m|METHOD_EXIT|[39m[[94m1[39m]|SCS_JWTAuthentication
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11040972[39m)[34m|METHOD_ENTRY|[39m[[94m74[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.getAccessToken[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11070581[39m)|STATEMENT_EXECUTE|[[94m18[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11071701[39m)|STATEMENT_EXECUTE|[[94m19[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11072880[39m)|STATEMENT_EXECUTE|[[94m19[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11073905[39m)|STATEMENT_EXECUTE|[[94m20[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11077601[39m)|HEAP_ALLOCATE|[[94m20[39m]|Bytes:[94m116[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m11098121[39m)|HEAP_ALLOCATE|[[94m20[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m13464226[39m)[1m[33m|SOQL_EXECUTE_BEGIN|[39m[22m[[94m20[39m]|Aggregations:[94m0[39m|SELECT Attribute__c, Credential__c, Value__c FROM External_Credential__c WHERE Credential__c = 'ulinc jwt assertion'
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m13492181[39m)|LIMIT_USAGE|[[94m20[39m]|SOQL|[94m1[39m|[94m100[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m13497544[39m)|LIMIT_USAGE|[[94m20[39m]|AGGS|[94m0[39m|[94m300[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19351589[39m)[1m[33m|SOQL_EXECUTE_EXPLAIN|[39m[22m[[94m20[39m]|TableScan on External_Credential__c : [], cardinality: [94m0[39m, sobjectCardinality: [94m11[39m, relativeCost [94m0[39m.[94m667[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19365874[39m)[1m[33m|SOQL_EXECUTE_END|[39m[22m[[94m20[39m]|Rows:[94m8[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19385879[39m)|LIMIT_USAGE|[[94m20[39m][1m[33m|SOQL_ROWS|[39m[22m[94m8[39m|[94m50000[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19397324[39m)|HEAP_ALLOCATE|[[94m20[39m]|Bytes:[94m36[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19414317[39m)|HEAP_ALLOCATE|[[94m20[39m]|Bytes:[94m1036[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19501184[39m)|HEAP_ALLOCATE|[[94m20[39m]|Bytes:[94m36[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19519055[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m20[39m]|jwtValues|List<External_Credential__c>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19545939[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m20[39m]|jwtValues|[1m[31m"List of size [94m8[31m too large to display"[39m[22m|0x2dbe0309
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19551717[39m)|STATEMENT_EXECUTE|[[94m21[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19556583[39m)|HEAP_ALLOCATE|[[94m21[39m]|Bytes:[94m115[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m19573909[39m)|HEAP_ALLOCATE|[[94m21[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m20056241[39m)[1m[33m|SOQL_EXECUTE_BEGIN|[39m[22m[[94m21[39m]|Aggregations:[94m0[39m|SELECT Attribute__c, Credential__c, Value__c FROM External_Credential__c WHERE Credential__c = 'ulinc Access Token'
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m20073368[39m)|LIMIT_USAGE|[[94m21[39m]|SOQL|[94m2[39m|[94m100[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m20077239[39m)|LIMIT_USAGE|[[94m21[39m]|AGGS|[94m0[39m|[94m300[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23393123[39m)[1m[33m|SOQL_EXECUTE_EXPLAIN|[39m[22m[[94m21[39m]|TableScan on External_Credential__c : [], cardinality: [94m0[39m, sobjectCardinality: [94m11[39m, relativeCost [94m0[39m.[94m667[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23405834[39m)[1m[33m|SOQL_EXECUTE_END|[39m[22m[[94m21[39m]|Rows:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23423320[39m)|LIMIT_USAGE|[[94m21[39m][1m[33m|SOQL_ROWS|[39m[22m[94m11[39m|[94m50000[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23434344[39m)|HEAP_ALLOCATE|[[94m21[39m]|Bytes:[94m16[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23448341[39m)|HEAP_ALLOCATE|[[94m21[39m]|Bytes:[94m424[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23490856[39m)|HEAP_ALLOCATE|[[94m21[39m]|Bytes:[94m16[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23505499[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m21[39m]|accessTokenValues|List<External_Credential__c>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23615415[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m21[39m]|accessTokenValues|[{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdCyMAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"grant_type"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc Access Token"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"client_credentials"[39m[22m},{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD2MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"client_assertion_typ ([94m1[31m more) ..."[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc Access Token"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"urn:ietf:params:oaut ([94m34[31m more) ..."[39m[22m},{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD3MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"client_id"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc Access Token"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m}]|0x3d490603
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23714455[39m)|STATEMENT_EXECUTE|[[94m23[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23874692[39m)|HEAP_ALLOCATE|[[94m24[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23897629[39m)|HEAP_ALLOCATE|[[94m24[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23904756[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m24[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23932326[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m24[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdCyMAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"grant_type"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc Access Token"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"client_credentials"[39m[22m}|0x1145751d
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23937057[39m)|STATEMENT_EXECUTE|[[94m24[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23963843[39m)|HEAP_ALLOCATE|[[94m25[39m]|Bytes:[94m10[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23985161[39m)|STATEMENT_EXECUTE|[[94m25[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m23985964[39m)|STATEMENT_EXECUTE|[[94m26[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24010931[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m26[39m]|[94mSCS_JWTAuthentication.grantType[39m|[1m[31m"client_credentials"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24018426[39m)|HEAP_ALLOCATE|[[94m24[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24023276[39m)|HEAP_ALLOCATE|[[94m24[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24026044[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m24[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24043128[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m24[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD2MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"client_assertion_typ ([94m1[31m more) ..."[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc Access Token"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"urn:ietf:params:oaut ([94m34[31m more) ..."[39m[22m}|0x4cc4b292
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24046449[39m)|STATEMENT_EXECUTE|[[94m24[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24058761[39m)|HEAP_ALLOCATE|[[94m27[39m]|Bytes:[94m21[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24062695[39m)|STATEMENT_EXECUTE|[[94m27[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24063563[39m)|STATEMENT_EXECUTE|[[94m28[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24069068[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m28[39m]|[94mSCS_JWTAuthentication.clientAssertionType[39m|[1m[31m"urn:ietf:params:oaut ([94m34[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24074073[39m)|HEAP_ALLOCATE|[[94m24[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24077822[39m)|HEAP_ALLOCATE|[[94m24[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24079993[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m24[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24094586[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m24[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD3MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"client_id"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc Access Token"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m}|0x2673ac15
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24097587[39m)|STATEMENT_EXECUTE|[[94m24[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24105971[39m)|STATEMENT_EXECUTE|[[94m25[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24109379[39m)|HEAP_ALLOCATE|[[94m24[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24115854[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m24[39m]|value|[94mnull[39m|
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24130862[39m)|STATEMENT_EXECUTE|[[94m35[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24140140[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24144548[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24147105[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24165067[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdCzMAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"scope"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"https://[94mupsB2C.onmic[39m ([94m56[31m more) ..."[39m[22m}|0x25174f6c
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24168762[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24171837[39m)|HEAP_ALLOCATE|[[94m37[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24177802[39m)|HEAP_ALLOCATE|[[94m39[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24182416[39m)|HEAP_ALLOCATE|[[94m41[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24187066[39m)|HEAP_ALLOCATE|[[94m43[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24189859[39m)|STATEMENT_EXECUTE|[[94m43[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24190617[39m)|STATEMENT_EXECUTE|[[94m44[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24196015[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m44[39m]|[94mSCS_JWTAuthentication.scope[39m|[1m[31m"https://[94mupsB2C.onmic[39m ([94m56[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24200800[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24204777[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24206993[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24220780[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD0MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"aud"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"https://[94mlogin.micros[39m ([94m62[31m more) ..."[39m[22m}|0x4a498982
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24223877[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24230737[39m)|STATEMENT_EXECUTE|[[94m41[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24231612[39m)|STATEMENT_EXECUTE|[[94m42[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24236251[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m42[39m]|[94mSCS_JWTAuthentication.aud[39m|[1m[31m"https://[94mlogin.micros[39m ([94m62[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24240736[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24244122[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24246173[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24259342[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD1MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"typ"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"JWT"[39m[22m}|0x12f32df4
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24261853[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24271643[39m)|HEAP_ALLOCATE|[[94m45[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24274472[39m)|STATEMENT_EXECUTE|[[94m45[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24275388[39m)|STATEMENT_EXECUTE|[[94m46[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24279639[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m46[39m]|[94mSCS_JWTAuthentication.typ[39m|[1m[31m"JWT"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24283730[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24287048[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24289048[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24302008[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD4MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"alg"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"RS256"[39m[22m}|0x44b7e60a
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24304532[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24315993[39m)|HEAP_ALLOCATE|[[94m47[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24318779[39m)|STATEMENT_EXECUTE|[[94m47[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24319613[39m)|STATEMENT_EXECUTE|[[94m48[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24323735[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m48[39m]|[94mSCS_JWTAuthentication.alg[39m|[1m[31m"RS256"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24327630[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24331115[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24333085[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24346545[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD5MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"sub"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m}|0x5bc4bddf
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24349226[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24352178[39m)|STATEMENT_EXECUTE|[[94m37[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24352911[39m)|STATEMENT_EXECUTE|[[94m38[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24357387[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m38[39m]|[94mSCS_JWTAuthentication.sub[39m|[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24361306[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24364748[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24366801[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24379156[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD6MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"iss"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m}|0x5dc73abc
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24381801[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24386382[39m)|STATEMENT_EXECUTE|[[94m39[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24387136[39m)|STATEMENT_EXECUTE|[[94m40[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24434673[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m40[39m]|[94mSCS_JWTAuthentication.iss[39m|[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24440735[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24444213[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m16[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24446399[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24459739[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Attribute__c"[39m[22m:[1m[31m"exp"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD7MAK"[39m[22m}|0x56d0307d
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24462351[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24475131[39m)|HEAP_ALLOCATE|[[94m49[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24478542[39m)|STATEMENT_EXECUTE|[[94m37[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24481662[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24485219[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m20[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24487256[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m36[39m]|value|External_Credential__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24507091[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|{[1m[31m"Id"[39m[22m:[1m[31m"a0ED6000008XdD8MAK"[39m[22m,[1m[31m"Attribute__c"[39m[22m:[1m[31m"x5t"[39m[22m,[1m[31m"Credential__c"[39m[22m:[1m[31m"ulinc jwt assertion"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"425a4d499447a17be17b ([94m20[31m more) ..."[39m[22m}|0x2d2c0b1b
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24510751[39m)|STATEMENT_EXECUTE|[[94m36[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24530054[39m)|STATEMENT_EXECUTE|[[94m49[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24531066[39m)|STATEMENT_EXECUTE|[[94m50[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24538008[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m50[39m]|[94mSCS_JWTAuthentication.x5t[39m|[1m[31m"425a4d499447a17be17b ([94m20[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24544760[39m)|HEAP_ALLOCATE|[[94m36[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24551567[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m36[39m]|value|[94mnull[39m|
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24555062[39m)|STATEMENT_EXECUTE|[[94m56[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m24557625[39m)|HEAP_ALLOCATE|[[94m56[39m]|Bytes:[94m16[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27498327[39m)|HEAP_ALLOCATE|[[94m56[39m]|Bytes:[94m11[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27533914[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m56[39m]|[94mSCS_JWTAuthentication.certificateName[39m|[1m[31m"upsscscmuat"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27537608[39m)|STATEMENT_EXECUTE|[[94m57[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27556871[39m)[34m|METHOD_ENTRY|[39m[[94m57[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.generateClientAssertion[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27582999[39m)|STATEMENT_EXECUTE|[[94m83[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27583803[39m)|STATEMENT_EXECUTE|[[94m86[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27657067[39m)|HEAP_ALLOCATE|[[94m86[39m]|Bytes:[94m56[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27667675[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m86[39m]|timeNow|Datetime|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27691390[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m86[39m]|timeNow|[1m[31m"[94m2026[31m-[94m06[31m-13T06:[94m19[31m:[94m33[[94m31m.555Z[39m"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27693605[39m)|STATEMENT_EXECUTE|[[94m87[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27713514[39m)|HEAP_ALLOCATE|[[94m87[39m]|Bytes:[94m56[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27718181[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m87[39m]|expiryDateTime|Datetime|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27725167[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m87[39m]|expiryDateTime|[1m[31m"[94m2026[31m-[94m06[31m-13T07:[94m19[31m:[94m33[[94m31m.555Z[39m"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27727272[39m)|STATEMENT_EXECUTE|[[94m88[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27805028[39m)|HEAP_ALLOCATE|[[94m95[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27832157[39m)|HEAP_ALLOCATE|[[94m88[39m]|Bytes:[94m12[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27846156[39m)|HEAP_ALLOCATE|[[94m88[39m]|Bytes:[94m12[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27853118[39m)|HEAP_ALLOCATE|[[94m88[39m]|Bytes:[94m12[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27856708[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m88[39m]|timeInUnix|Long|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27864931[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m88[39m]|timeInUnix|[94m1781335173[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27867730[39m)|STATEMENT_EXECUTE|[[94m91[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27884918[39m)|HEAP_ALLOCATE|[[94m91[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27947382[39m)|HEAP_ALLOCATE|[[94m96[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27971145[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m91[39m]|claims|Map<String,ANY>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m27996573[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m91[39m]|claims|{[1m[31m"iss"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m,[1m[31m"sub"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m,[1m[31m"aud"[39m[22m:[1m[31m"https://[94mlogin.micros[39m ([94m62[31m more) ..."[39m[22m,[1m[31m"scope"[39m[22m:[1m[31m"https://[94mupsB2C.onmic[39m ([94m56[31m more) ..."[39m[22m,[1m[31m"exp"[39m[22m:[94m1781335173[39m}|0x1d7d866
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28000107[39m)|STATEMENT_EXECUTE|[[94m100[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28005117[39m)|HEAP_ALLOCATE|[[94m100[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28032536[39m)[34m|METHOD_ENTRY|[39m[[94m103[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.calculateCertificateThumbprint[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28040213[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m139[39m]|certificatethumbprint|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28045316[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m139[39m]|certificatethumbprint|[1m[31m"425a4d499447a17be17b ([94m20[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28049282[39m)|STATEMENT_EXECUTE|[[94m139[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28050204[39m)|STATEMENT_EXECUTE|[[94m140[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28094702[39m)|HEAP_ALLOCATE|[[94m140[39m]|Bytes:[94m15[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28103878[39m)|SYSTEM_METHOD_ENTRY|[[94m1[39m]|[94mEncodingUtil.EncodingUtil[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28105586[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28112851[39m)|SYSTEM_METHOD_EXIT|[[94m1[39m]|EncodingUtil
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28130888[39m)[34m|METHOD_ENTRY|[39m[[94m140[39m]||[94mSystem.EncodingUtil.convertFromHex[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28872031[39m)[34m|METHOD_EXIT|[39m[[94m140[39m]||[94mSystem.EncodingUtil.convertFromHex[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28876527[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m140[39m]|thumbprintBlob|Blob|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28897812[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m140[39m]|thumbprintBlob|BLOB([94m20[39m bytes)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28900169[39m)|STATEMENT_EXECUTE|[[94m141[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28904957[39m)[34m|METHOD_ENTRY|[39m[[94m141[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28931735[39m)[34m|METHOD_EXIT|[39m[[94m141[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28933867[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m141[39m]|encodedThumbprint|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28939932[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m141[39m]|encodedThumbprint|[1m[31m"QlpNSZRHoXvhe4ZLYF/I ([94m8[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28942137[39m)|STATEMENT_EXECUTE|[[94m142[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28946346[39m)[34m|METHOD_ENTRY|[39m[[94m142[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28951662[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m133[39m]|base64Encoded|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28956274[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m133[39m]|base64Encoded|[1m[31m"QlpNSZRHoXvhe4ZLYF/I ([94m8[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28958772[39m)|STATEMENT_EXECUTE|[[94m133[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28959668[39m)|STATEMENT_EXECUTE|[[94m134[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28961303[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28963600[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28992728[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m28[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28997535[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m28999562[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29009488[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m28[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29013780[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m134[39m]|noPaddingString|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29018423[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m134[39m]|noPaddingString|[1m[31m"QlpNSZRHoXvhe4ZLYF_I ([94m8[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29020440[39m)|STATEMENT_EXECUTE|[[94m135[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29022066[39m)|HEAP_ALLOCATE|[[94m135[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29034463[39m)|HEAP_ALLOCATE|[[94m135[39m]|Bytes:[94m27[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29039760[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m135[39m]|noPaddingString|[1m[31m"QlpNSZRHoXvhe4ZLYF_I ([94m7[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29041510[39m)|STATEMENT_EXECUTE|[[94m136[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29043500[39m)[34m|METHOD_EXIT|[39m[[94m142[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29046169[39m)[34m|METHOD_EXIT|[39m[[94m103[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.calculateCertificateThumbprint[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29055500[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m100[39m]|header|Map<String,ANY>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29068551[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m100[39m]|header|{[1m[31m"alg"[39m[22m:[1m[31m"RS256"[39m[22m,[1m[31m"typ"[39m[22m:[1m[31m"JWT"[39m[22m,[1m[31m"x5t"[39m[22m:[1m[31m"QlpNSZRHoXvhe4ZLYF_I ([94m7[31m more) ..."[39m[22m}|0x105077cc
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29071137[39m)|STATEMENT_EXECUTE|[[94m107[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29076017[39m)[34m|METHOD_ENTRY|[39m[[94m107[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.generate[39m(Map<String,ANY>, Map<String,ANY>)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29081037[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m112[39m]|claims|Map<String,ANY>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29089843[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m112[39m]|claims|{[1m[31m"iss"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m,[1m[31m"sub"[39m[22m:[1m[31m"d10163ce-8fcf-44e1-a ([94m16[31m more) ..."[39m[22m,[1m[31m"aud"[39m[22m:[1m[31m"https://[94mlogin.micros[39m ([94m62[31m more) ..."[39m[22m,[1m[31m"scope"[39m[22m:[1m[31m"https://[94mupsB2C.onmic[39m ([94m56[31m more) ..."[39m[22m,[1m[31m"exp"[39m[22m:[94m1781335173[39m}|0x1d7d866
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29093166[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m112[39m]|header|Map<String,ANY>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29098221[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m112[39m]|header|{[1m[31m"alg"[39m[22m:[1m[31m"RS256"[39m[22m,[1m[31m"typ"[39m[22m:[1m[31m"JWT"[39m[22m,[1m[31m"x5t"[39m[22m:[1m[31m"QlpNSZRHoXvhe4ZLYF_I ([94m7[31m more) ..."[39m[22m}|0x105077cc
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29102166[39m)|STATEMENT_EXECUTE|[[94m112[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29103168[39m)|STATEMENT_EXECUTE|[[94m115[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29132247[39m)|HEAP_ALLOCATE|[[94m115[39m]|Bytes:[94m24[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29144091[39m)|SYSTEM_METHOD_ENTRY|[[94m1[39m]|[94mJSON.JSON[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29145857[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29149818[39m)|SYSTEM_METHOD_EXIT|[[94m1[39m]|JSON
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29154235[39m)[34m|METHOD_ENTRY|[39m[[94m115[39m]||[94mSystem.JSON.serialize[39m(Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29492330[39m)[34m|METHOD_EXIT|[39m[[94m115[39m]||[94mSystem.JSON.serialize[39m(Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29524476[39m)|HEAP_ALLOCATE|[[94m115[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29531073[39m)[34m|METHOD_ENTRY|[39m[[94m115[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29546876[39m)[34m|METHOD_EXIT|[39m[[94m115[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29549095[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m115[39m]|encodedHeader|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29555650[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m115[39m]|encodedHeader|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m64[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29557787[39m)|STATEMENT_EXECUTE|[[94m116[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29560063[39m)[34m|METHOD_ENTRY|[39m[[94m116[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29564968[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m133[39m]|base64Encoded|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29568985[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m133[39m]|base64Encoded|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m64[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29571020[39m)|STATEMENT_EXECUTE|[[94m133[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29571760[39m)|STATEMENT_EXECUTE|[[94m134[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29579643[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m84[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29587573[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m84[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29591258[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m134[39m]|noPaddingString|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29595386[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m134[39m]|noPaddingString|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m64[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29597171[39m)|STATEMENT_EXECUTE|[[94m135[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29602913[39m)|HEAP_ALLOCATE|[[94m135[39m]|Bytes:[94m84[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29607944[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m135[39m]|noPaddingString|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m64[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29609622[39m)|STATEMENT_EXECUTE|[[94m136[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29611239[39m)[34m|METHOD_EXIT|[39m[[94m116[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29614628[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m116[39m]|encodedHeader|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m64[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29616361[39m)|STATEMENT_EXECUTE|[[94m119[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29618412[39m)[34m|METHOD_ENTRY|[39m[[94m119[39m]||[94mSystem.JSON.serialize[39m(Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29776118[39m)[34m|METHOD_EXIT|[39m[[94m119[39m]||[94mSystem.JSON.serialize[39m(Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29791456[39m)|HEAP_ALLOCATE|[[94m119[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29796727[39m)[34m|METHOD_ENTRY|[39m[[94m119[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29810087[39m)[34m|METHOD_EXIT|[39m[[94m119[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29812112[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m119[39m]|encodedClaims|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29817557[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m119[39m]|encodedClaims|[1m[31m"eyJleHAiOjE3ODEzMzUx ([94m364[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29819531[39m)|STATEMENT_EXECUTE|[[94m120[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29821562[39m)[34m|METHOD_ENTRY|[39m[[94m120[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29825759[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m133[39m]|base64Encoded|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29829852[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m133[39m]|base64Encoded|[1m[31m"eyJleHAiOjE3ODEzMzUx ([94m364[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29831808[39m)|STATEMENT_EXECUTE|[[94m133[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29832582[39m)|STATEMENT_EXECUTE|[[94m134[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29842129[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m384[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29853282[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m384[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29856936[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m134[39m]|noPaddingString|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29861165[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m134[39m]|noPaddingString|[1m[31m"eyJleHAiOjE3ODEzMzUx ([94m364[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29862910[39m)|STATEMENT_EXECUTE|[[94m135[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29873014[39m)|HEAP_ALLOCATE|[[94m135[39m]|Bytes:[94m382[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29878379[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m135[39m]|noPaddingString|[1m[31m"eyJleHAiOjE3ODEzMzUx ([94m362[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29880057[39m)|STATEMENT_EXECUTE|[[94m136[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29881590[39m)[34m|METHOD_EXIT|[39m[[94m120[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29884909[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m120[39m]|encodedClaims|[1m[31m"eyJleHAiOjE3ODEzMzUx ([94m362[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29886691[39m)|STATEMENT_EXECUTE|[[94m122[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29888207[39m)|HEAP_ALLOCATE|[[94m122[39m]|Bytes:[94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29896429[39m)|HEAP_ALLOCATE|[[94m122[39m]|Bytes:[94m467[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29898234[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m122[39m]|headerPayload|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29902546[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m122[39m]|headerPayload|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m447[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29904337[39m)|STATEMENT_EXECUTE|[[94m124[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29905451[39m)|HEAP_ALLOCATE|[[94m124[39m]|Bytes:[94m10[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29919362[39m)|HEAP_ALLOCATE|[[94m124[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29950132[39m)|HEAP_ALLOCATE|[[94m124[39m]|Bytes:[94m55[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29956520[39m)|SYSTEM_METHOD_ENTRY|[[94m1[39m]|[94mCrypto.Crypto[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29958152[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29961742[39m)|SYSTEM_METHOD_EXIT|[[94m1[39m]|Crypto
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m29990910[39m)[34m|METHOD_ENTRY|[39m[[94m124[39m]||[94mSystem.Crypto.signWithCertificate[39m(String, Blob, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34841100[39m)[34m|METHOD_EXIT|[39m[[94m124[39m]||[94mSystem.Crypto.signWithCertificate[39m(String, Blob, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34854517[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m124[39m]|signatureBlob|Blob|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34879487[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m124[39m]|signatureBlob|BLOB([94m256[39m bytes)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34883470[39m)|STATEMENT_EXECUTE|[[94m125[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34894707[39m)[34m|METHOD_ENTRY|[39m[[94m125[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34939358[39m)[34m|METHOD_EXIT|[39m[[94m125[39m]||[94mSystem.EncodingUtil.base64Encode[39m(Blob)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34941429[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m125[39m]|encodedSignature|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34950666[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m125[39m]|encodedSignature|[1m[31m"RtelHrozFzyaqu5oIeDj ([94m324[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34953074[39m)|STATEMENT_EXECUTE|[[94m126[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34956818[39m)[34m|METHOD_ENTRY|[39m[[94m126[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34961342[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m133[39m]|base64Encoded|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34965653[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m133[39m]|base64Encoded|[1m[31m"RtelHrozFzyaqu5oIeDj ([94m324[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34968068[39m)|STATEMENT_EXECUTE|[[94m133[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34969150[39m)|STATEMENT_EXECUTE|[[94m134[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m34998072[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m344[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35012294[39m)|HEAP_ALLOCATE|[[94m134[39m]|Bytes:[94m344[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35017986[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m134[39m]|noPaddingString|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35024755[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m134[39m]|noPaddingString|[1m[31m"RtelHrozFzyaqu5oIeDj ([94m324[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35027706[39m)|STATEMENT_EXECUTE|[[94m135[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35046145[39m)|HEAP_ALLOCATE|[[94m135[39m]|Bytes:[94m342[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35052168[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m135[39m]|noPaddingString|[1m[31m"RtelHrozFzyaqu5oIeDj ([94m322[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35053863[39m)|STATEMENT_EXECUTE|[[94m136[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35055668[39m)[34m|METHOD_EXIT|[39m[[94m126[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.removePaddingForBase64Url[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35059124[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m126[39m]|encodedSignature|[1m[31m"RtelHrozFzyaqu5oIeDj ([94m322[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35061122[39m)|STATEMENT_EXECUTE|[[94m128[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35068199[39m)|HEAP_ALLOCATE|[[94m128[39m]|Bytes:[94m810[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35070275[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m128[39m]|jwt|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35075039[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m128[39m]|jwt|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m790[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35076850[39m)|STATEMENT_EXECUTE|[[94m130[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35079420[39m)[34m|METHOD_EXIT|[39m[[94m107[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.generate[39m(Map<String,ANY>, Map<String,ANY>)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35081930[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m107[39m]|clientAssertion|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35085820[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m107[39m]|clientAssertion|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m790[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35087700[39m)|STATEMENT_EXECUTE|[[94m109[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35090010[39m)[34m|METHOD_EXIT|[39m[[94m57[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.generateClientAssertion[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35092339[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m57[39m]|clientAssertion|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35096488[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m57[39m]|clientAssertion|[1m[31m"eyJ4NXQiOiJRbHBOU1pS ([94m790[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35098407[39m)|STATEMENT_EXECUTE|[[94m59[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35126561[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m59[39m]|request|[94mSystem.HttpRequest[39m|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35458290[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m59[39m]|request|[1m[31m"[94mSystem.HttpRequest[39m[Endpoint=[94mnull[31m, Method=[94mnull[31m]"[39m[22m|0x2dd7306e
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35464676[39m)|STATEMENT_EXECUTE|[[94m60[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35468886[39m)|HEAP_ALLOCATE|[[94m60[39m]|Bytes:[94m25[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35537237[39m)|STATEMENT_EXECUTE|[[94m61[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35553322[39m)|STATEMENT_EXECUTE|[[94m62[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35554782[39m)|HEAP_ALLOCATE|[[94m62[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35562236[39m)|STATEMENT_EXECUTE|[[94m63[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35563264[39m)|HEAP_ALLOCATE|[[94m63[39m]|Bytes:[94m12[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35565426[39m)|HEAP_ALLOCATE|[[94m63[39m]|Bytes:[94m33[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35580069[39m)|STATEMENT_EXECUTE|[[94m64[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35581227[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m10[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35586703[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35608815[39m)[34m|METHOD_ENTRY|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35645029[39m)[34m|METHOD_EXIT|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35647288[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m12[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35651324[39m)[34m|METHOD_ENTRY|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35660875[39m)[34m|METHOD_EXIT|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35662758[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m7[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35666111[39m)[34m|METHOD_ENTRY|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35677232[39m)[34m|METHOD_EXIT|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35684708[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m169[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35686747[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m23[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35689997[39m)[34m|METHOD_ENTRY|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35699567[39m)[34m|METHOD_EXIT|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35701317[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m18[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35703834[39m)[34m|METHOD_ENTRY|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35715305[39m)[34m|METHOD_EXIT|[39m[[94m64[39m]||[94mSystem.EncodingUtil.urlEncode[39m(String, String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35720642[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m915[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35725822[39m)|HEAP_ALLOCATE|[[94m64[39m]|Bytes:[94m1084[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35757657[39m)|STATEMENT_EXECUTE|[[94m66[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35770235[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m66[39m]|http|[94mSystem.Http[39m|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35844810[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m66[39m]|http|[1m[31m"[94mSystem.Http[39m[]"[39m[22m|0x61a0fbc9
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35848183[39m)|STATEMENT_EXECUTE|[[94m67[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35918475[39m)|LIMIT_USAGE|[[94m67[39m]|CALLOUT|[94m1[39m|[94m100[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m35924151[39m)|CALLOUT_REQUEST|[[94m67[39m]|[94mSystem.HttpRequest[39m[Endpoint=callout:Ulinc_AccessToken, Method=POST]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m252[39m ([94m252301042[39m)|NAMED_CREDENTIAL_REQUEST|NamedCallout[Named Credential Id=0XAHs000000sbJz, Named Credential Name=Ulinc_AccessToken, Endpoint=https://[94mlogin.microsoft.com[39m/f9032f1f-2bf6-46bc-a40d-58d6de0dd29a/oauth2/v2.[94m0[39m/token, Method=POST, External Credential Type=EXTERNAL, HTTP Header Authorization=Method: Not set - Credential: Not set, Content-Type=application/x-www-form-urlencoded, Request Size bytes=[94m1084[39m, Retry on [94m401[39m=True]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m252[39m ([94m252774180[39m)|NAMED_CREDENTIAL_RESPONSE_DETAIL|{[1m[31m"error"[39m[22m:[1m[31m"invalid_client"[39m[22m,[1m[31m"error_description"[39m[22m:[1m[31m"AADSTS700027: The certificate with identifier used to sign the client assertion is not registered on application. [Reason - The key was not found., Thumbprint of key used by client: '425A4D499447A17BE17B864B605FC833116A0F20', Please visit the Azure Portal, Graph Explorer or directly use MS Graph to see configured keys for app Id 'd10163ce-8fcf-44e1-a598-7e7cef993b65'. Review the documentation at https://[94mdocs.microsoft.com[39m/en-us/graph/deployments to    <... truncated: [94m420[31m ...>   timestamp"[39m[22m:[1m[31m"[94m2026[31m-[94m06[31m-[94m13[31m [94m06[31m:[94m19[31m:33Z"[39m[22m,[1m[31m"trace_id"[39m[22m:[1m[31m"[94m96963062[31m-[94m0231[31m-42e5-b2a1-6e3d84e62b00"[39m[22m,[1m[31m"correlation_id"[39m[22m:[1m[31m"5fc2cb56-6ab1-[94m4963[31m-aef0-0dbd86a65287"[39m[22m,[1m[31m"error_uri"[39m[22m:[1m[31m"https://[94mlogin.microsoft.com[39m/error?code=[94m700027[31m"[39m[22m}
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m252835845[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m2426[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m254[39m ([94m254204546[39m)|NAMED_CREDENTIAL_RESPONSE|NamedCallout[Named Credential Id=0XAHs000000sbJz, Named Credential Name=Ulinc_AccessToken, Status Code=[94m401[39m, Content-Type=application/json; charset=utf-[94m8[39m, Response Size bytes=[94m1120[39m, Overall Callout Time ms=[94m211[39m, Connect Time ms=[94m103[39m, Interceptor Time ms=[94m0[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255179014[39m)|CALLOUT_RESPONSE|[[94m67[39m]|[94mSystem.HttpResponse[39m[Status=Unauthorized, StatusCode=[94m401[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255213785[39m)|HEAP_ALLOCATE|[[94m67[39m]|Bytes:[94m1136[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255253905[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m67[39m]|response|[94mSystem.HttpResponse[39m|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255348964[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m67[39m]|response|[1m[31m"[94mSystem.HttpResponse[39m[Status=Unauthorized, StatusCode=[94m401[31m]"[39m[22m|0x7de03fae
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255425439[39m)|STATEMENT_EXECUTE|[[94m73[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255427279[39m)|STATEMENT_EXECUTE|[[94m74[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255443919[39m)[34m|METHOD_EXIT|[39m[[94m74[39m]|01pHs00000IijmB|[94mSCS_JWTAuthentication.getAccessToken[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255455789[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m74[39m]|accessToken|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255467181[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m74[39m]|accessToken|[94mnull[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255470281[39m)|STATEMENT_EXECUTE|[[94m75[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m255477838[39m)|HEAP_ALLOCATE|[[94m75[39m]|Bytes:[94m11[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m258818728[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m15[39m]|[94mSCS_Utility.LOG_MAX_LENGTH[39m|Integer|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m258958781[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m61[39m]|[94mSCS_Utility.cachedIntegrationUserMap[39m|Map<Id,User>|[94mtrue[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m258974236[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m18[39m]|[94mSCS_Utility.isSandbox[39m|Boolean|[94mfalse[39m|[94mtrue[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m258999457[39m)|HEAP_ALLOCATE|[[94m75[39m]|Bytes:[94m15[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259009541[39m)|HEAP_ALLOCATE|[[94m75[39m]|Bytes:[94m92[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259013791[39m)|HEAP_ALLOCATE|[[94m75[39m]|Bytes:[94m21[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259016777[39m)|HEAP_ALLOCATE|[[94m75[39m]|Bytes:[94m2[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259051612[39m)[34m|METHOD_ENTRY|[39m[[94m14[39m]|01pHs00000E9zKO|[94mSCS_Utility.SCS_Utility[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259056953[39m)|STATEMENT_EXECUTE|[[94m14[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259061836[39m)|STATEMENT_EXECUTE|[[94m14[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259063384[39m)|STATEMENT_EXECUTE|[[94m15[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259072340[39m)|HEAP_ALLOCATE|[[94m15[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259096618[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m15[39m]|[94mSCS_Utility.LOG_MAX_LENGTH[39m|[94m5000[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259100311[39m)|STATEMENT_EXECUTE|[[94m114[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259108266[39m)[34m|METHOD_EXIT|[39m[[94m14[39m]|SCS_Utility
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259130550[39m)[34m|METHOD_ENTRY|[39m[[94m75[39m]|01pHs00000E9zKO|[94mSCS_Utility.getEndpoint[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259159380[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m123[39m]|name|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259171902[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m123[39m]|name|[1m[31m"getProfiles"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259176641[39m)|STATEMENT_EXECUTE|[[94m123[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259177464[39m)|STATEMENT_EXECUTE|[[94m124[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259180021[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m124[39m]|endpoint|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259185732[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m124[39m]|endpoint|[94mnull[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m259187587[39m)|STATEMENT_EXECUTE|[[94m125[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262141582[39m)|HEAP_ALLOCATE|[[94m125[39m]|Bytes:[94m48[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262182299[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m125[39m]|getEndPoint|CEP_APIs__c|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262453506[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m125[39m]|getEndPoint|{[1m[31m"LastModifiedDate"[39m[22m:[1m[31m"[94m2025[31m-[94m12[31m-18T15:[94m58[31m:[94m02[[94m31m.000Z[39m"[39m[22m,[1m[31m"IsDeleted"[39m[22m:[94mfalse[39m,[1m[31m"CreatedById"[39m[22m:[1m[31m"005D600000C68szIAB"[39m[22m,[1m[31m"CreatedDate"[39m[22m:[1m[31m"[94m2025[31m-[94m02[31m-12T16:[94m27[31m:[94m17[[94m31m.000Z[39m"[39m[22m,[1m[31m"Id"[39m[22m:[1m[31m"a0hD6000005YCE2IAO"[39m[22m,[1m[31m"CurrencyIsoCode"[39m[22m:[1m[31m"USD"[39m[22m,[1m[31m"LastModifiedById"[39m[22m:[1m[31m"005D600000CkLhnIAF"[39m[22m,[1m[31m"SetupOwnerId"[39m[22m:[1m[31m"00DD6000000VSmgMAG"[39m[22m,[1m[31m"Name"[39m[22m:[1m[31m"getProfiles"[39m[22m,[1m[31m"SystemModstamp"[39m[22m:[1m[31m"[94m2025[31m-[94m12[31m-18T15:[94m58[31m:[94m02[[94m31m.000Z[39m"[39m[22m,[1m[31m"Value__c"[39m[22m:[1m[31m"https://scsapi-[94mgw.am[39m ([94m40[31m more) ..."[39m[22m}|0x52922c1e
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262469576[39m)|STATEMENT_EXECUTE|[[94m127[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262504441[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m127[39m]|endpoint|[1m[31m"https://scsapi-[94mgw.am[39m ([94m40[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262508302[39m)|STATEMENT_EXECUTE|[[94m128[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262518041[39m)[34m|METHOD_EXIT|[39m[[94m75[39m]|01pHs00000E9zKO|[94mSCS_Utility.getEndpoint[39m(String)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262523338[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m75[39m]|endpoint|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262528831[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m75[39m]|endpoint|[1m[31m"https://scsapi-[94mgw.am[39m ([94m40[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262531144[39m)|STATEMENT_EXECUTE|[[94m77[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262550843[39m)|HEAP_ALLOCATE|[[94m77[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262562507[39m)|HEAP_ALLOCATE|[[94m78[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262621699[39m)|HEAP_ALLOCATE|[[94m79[39m]|Bytes:[94m6[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262628284[39m)|HEAP_ALLOCATE|[[94m80[39m]|Bytes:[94m8[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262636864[39m)|HEAP_ALLOCATE|[[94m81[39m]|Bytes:[94m7[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262641461[39m)|HEAP_ALLOCATE|[[94m82[39m]|Bytes:[94m17[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262649743[39m)|HEAP_ALLOCATE|[[94m83[39m]|Bytes:[94m5[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262661686[39m)|HEAP_ALLOCATE|[[94m84[39m]|Bytes:[94m9[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262686795[39m)|HEAP_ALLOCATE|[[94m85[39m]|Bytes:[94m8[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262693027[39m)|HEAP_ALLOCATE|[[94m86[39m]|Bytes:[94m10[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262697971[39m)|HEAP_ALLOCATE|[[94m87[39m]|Bytes:[94m13[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262703558[39m)|HEAP_ALLOCATE|[[94m88[39m]|Bytes:[94m13[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262708160[39m)|HEAP_ALLOCATE|[[94m89[39m]|Bytes:[94m13[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262768195[39m)|HEAP_ALLOCATE|[[94m89[39m]|Bytes:[94m105[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262783632[39m)|SYSTEM_METHOD_ENTRY|[[94m1[39m]|[94mUserInfo.UserInfo[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262786057[39m)|STATEMENT_EXECUTE|[[94m1[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262795195[39m)|SYSTEM_METHOD_EXIT|[[94m1[39m]|UserInfo
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262805934[39m)[34m|METHOD_ENTRY|[39m[[94m89[39m]||[94mSystem.UserInfo.getUserEmail[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262874878[39m)[34m|METHOD_EXIT|[39m[[94m89[39m]||[94mSystem.UserInfo.getUserEmail[39m()
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262882865[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m77[39m]|data|Map<String,ANY>|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262901101[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m77[39m]|data|[1m[31m"Map of size [94m12[31m too large to display"[39m[22m|0x4492e729
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262903890[39m)|STATEMENT_EXECUTE|[[94m91[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262905338[39m)|HEAP_ALLOCATE|[[94m91[39m]|Bytes:[94m10[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262914905[39m)|HEAP_ALLOCATE|[[94m91[39m]|Bytes:[94m70[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262939014[39m)[1m[32m|USER_DEBUG|[39m[22m[[94m91[39m]|[1m[36mDEBUG[39m[22m|endpoint: https://scsapi-[94mgw.ams1907.com[39m/gateway/cep/[94m1[39m.[94m0[39m/getAllProfiles
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262943490[39m)|STATEMENT_EXECUTE|[[94m92[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262954745[39m)[34m|METHOD_ENTRY|[39m[[94m92[39m]|01pD600000QKlEz|[94mCRM_AccountController.doPost[39m(String, String, Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262962933[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m39[39m]|endpoint|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262969024[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m39[39m]|endpoint|[1m[31m"https://scsapi-[94mgw.am[39m ([94m40[31m more) ..."[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262971095[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m39[39m]|accessToken|String|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262975883[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m39[39m]|accessToken|[94mnull[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262979469[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m39[39m]|payload|Object|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262983679[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m39[39m]|payload|[1m[31m"Map of size [94m12[31m too large to display"[39m[22m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262986491[39m)|STATEMENT_EXECUTE|[[94m39[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m262987403[39m)|STATEMENT_EXECUTE|[[94m40[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263007321[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m40[39m]|req|[94mSystem.HttpRequest[39m|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263109672[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m40[39m]|req|[1m[31m"[94mSystem.HttpRequest[39m[Endpoint=[94mnull[31m, Method=[94mnull[31m]"[39m[22m|0x31401b1c
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263115376[39m)|STATEMENT_EXECUTE|[[94m41[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263162760[39m)|STATEMENT_EXECUTE|[[94m42[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263174991[39m)|STATEMENT_EXECUTE|[[94m43[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263177422[39m)|HEAP_ALLOCATE|[[94m43[39m]|Bytes:[94m13[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263180589[39m)|HEAP_ALLOCATE|[[94m43[39m]|Bytes:[94m7[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263186426[39m)|HEAP_ALLOCATE|[[94m43[39m]|Bytes:[94m11[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263204826[39m)|STATEMENT_EXECUTE|[[94m44[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263219306[39m)|STATEMENT_EXECUTE|[[94m45[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263221188[39m)|HEAP_ALLOCATE|[[94m45[39m]|Bytes:[94m15[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263224218[39m)|HEAP_ALLOCATE|[[94m45[39m]|Bytes:[94m17[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263233800[39m)|STATEMENT_EXECUTE|[[94m46[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263249689[39m)|STATEMENT_EXECUTE|[[94m47[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m263256284[39m)[34m|METHOD_ENTRY|[39m[[94m47[39m]||[94mSystem.JSON.serialize[39m(Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264133174[39m)[34m|METHOD_EXIT|[39m[[94m47[39m]||[94mSystem.JSON.serialize[39m(Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264211826[39m)|STATEMENT_EXECUTE|[[94m48[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264217056[39m)|HEAP_ALLOCATE|[[94m48[39m]|Bytes:[94m6[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264289279[39m)|HEAP_ALLOCATE|[[94m48[39m]|Bytes:[94m217[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264302313[39m)|HEAP_ALLOCATE|[[94m48[39m]|Bytes:[94m223[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264315633[39m)[1m[32m|USER_DEBUG|[39m[22m[[94m48[39m]|[1m[36mDEBUG[39m[22m|body: {[1m[31m"employeeEmail"[39m[22m:[1m[31m"hsingara@[94mups.com[39m"[39m[22m,[1m[31m"favoritesOnly"[39m[22m:[94mfalse[39m,[1m[31m"sortAscending"[39m[22m:[94mtrue[39m,[1m[31m"sortColumn"[39m[22m:[1m[31m""[39m[22m,[1m[31m"pageSize"[39m[22m:[94m10[39m,[1m[31m"pageIndex"[39m[22m:[94m0[39m,[1m[31m"roles"[39m[22m:[],[1m[31m"hideLostCustomers"[39m[22m:[94mfalse[39m,[1m[31m"country"[39m[22m:[94mnull[39m,[1m[31m"products"[39m[22m:[],[1m[31m"status"[39m[22m:[94mnull[39m,[1m[31m"text"[39m[22m:[1m[31m"test"[39m[22m}
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264323545[39m)|STATEMENT_EXECUTE|[[94m49[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264342125[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m49[39m]|http|[94mSystem.Http[39m|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264441934[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m49[39m]|http|[1m[31m"[94mSystem.Http[39m[]"[39m[22m|0x5fc06f30
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264447195[39m)|STATEMENT_EXECUTE|[[94m50[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264448516[39m)|STATEMENT_EXECUTE|[[94m50[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264449694[39m)|STATEMENT_EXECUTE|[[94m51[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264499113[39m)|LIMIT_USAGE|[[94m51[39m]|CALLOUT|[94m2[39m|[94m100[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m264507221[39m)|CALLOUT_REQUEST|[[94m51[39m]|[94mSystem.HttpRequest[39m[Endpoint=https://scsapi-[94mgw.ams1907.com[39m/gateway/cep/[94m1[39m.[94m0[39m/getAllProfiles, Method=POST]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m480237800[39m)|HEAP_ALLOCATE|[EXTERNAL]|Bytes:[94m578[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481272682[39m)|CALLOUT_RESPONSE|[[94m51[39m]|[94mSystem.HttpResponse[39m[Status=Unauthorized, StatusCode=[94m401[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481298225[39m)|HEAP_ALLOCATE|[[94m51[39m]|Bytes:[94m219[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481330035[39m)[34m|METHOD_EXIT|[39m[[94m92[39m]|01pD600000QKlEz|[94mCRM_AccountController.doPost[39m(String, String, Object)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481342821[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m92[39m]|res|[94mSystem.HttpResponse[39m|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481399213[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m92[39m]|res|[1m[31m"[94mSystem.HttpResponse[39m[Status=Unauthorized, StatusCode=[94m401[31m]"[39m[22m|0x79d8c9af
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481404044[39m)|STATEMENT_EXECUTE|[[94m93[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481432202[39m)[34m|METHOD_ENTRY|[39m[[94m93[39m]|01pD600000QKlEz|[94mCRM_AccountController.parseResponse[39m([94mSystem.HttpResponse[39m)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481462208[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m58[39m]|res|[94mSystem.HttpResponse[39m|[94mtrue[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481483870[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m58[39m]|res|[1m[31m"[94mSystem.HttpResponse[39m[Status=Unauthorized, StatusCode=[94m401[31m]"[39m[22m|0x79d8c9af
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481490183[39m)|STATEMENT_EXECUTE|[[94m58[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481491006[39m)|STATEMENT_EXECUTE|[[94m59[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481523457[39m)[1m[36m|VARIABLE_SCOPE_BEGIN|[39m[22m[[94m59[39m]|code|Integer|[94mfalse[39m|[94mfalse[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481528477[39m)|HEAP_ALLOCATE|[[94m59[39m]|Bytes:[94m4[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481535137[39m)[1m[36m|VARIABLE_ASSIGNMENT|[39m[22m[[94m59[39m]|code|[94m401[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481545056[39m)|STATEMENT_EXECUTE|[[94m61[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481545954[39m)|STATEMENT_EXECUTE|[[94m69[39m]
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481588819[39m)|HEAP_ALLOCATE|[[94m69[39m]|Bytes:[94m24[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481624436[39m)|HEAP_ALLOCATE|[[94m69[39m]|Bytes:[94m3[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481630010[39m)|HEAP_ALLOCATE|[[94m69[39m]|Bytes:[94m2[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481648652[39m)|HEAP_ALLOCATE|[[94m69[39m]|Bytes:[94m203[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481657188[39m)|HEAP_ALLOCATE|[[94m69[39m]|Bytes:[94m232[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481714988[39m)[34m|METHOD_EXIT|[39m[[94m93[39m]|01pD600000QKlEz|[94mCRM_AccountController.parseResponse[39m([94mSystem.HttpResponse[39m)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481787398[39m)|[1m[32mFATAL_ERROR[39m[22m|[1m[[94m31mSystem.CalloutException[39m[39m[22m: Callout returned status [94m401[39m: {
+[1m[31m"apiName"[39m[22m:[1m[31m"cep"[39m[22m,
+[1m[31m"faultName"[39m[22m:[1m[31m"Access Denied"[39m[22m ,
+[1m[31m"errorCode"[39m[22m: [1m[31m"[94m401[31m"[39m[22m,
+[1m[31m"errorDate"[39m[22m:[1m[31m"[94m2026[31m-[94m06[31m-[94m13[31m"[39m[22m,
+[1m[31m"errorTime"[39m[22m:[1m[31m"[94m06[31m:[94m19[31m:[94m33[31m"[39m[22m,
+[1m[31m"errorDescription"[39m[22m: [1m[31m"You are unauthorized to access the requested resource"[39m[22m
+}
+
+[94mClass.CRM_AccountController.parseResponse[39m: line [94m69[39m, column [94m1[39m
+[94mClass.CRM_AccountController.getAccountList[39m: line [94m93[39m, column [94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m481802439[39m)|[1m[32mFATAL_ERROR[39m[22m|[1m[[94m31mSystem.CalloutException[39m[39m[22m: Callout returned status [94m401[39m: {
+[1m[31m"apiName"[39m[22m:[1m[31m"cep"[39m[22m,
+[1m[31m"faultName"[39m[22m:[1m[31m"Access Denied"[39m[22m ,
+[1m[31m"errorCode"[39m[22m: [1m[31m"[94m401[31m"[39m[22m,
+[1m[31m"errorDate"[39m[22m:[1m[31m"[94m2026[31m-[94m06[31m-[94m13[31m"[39m[22m,
+[1m[31m"errorTime"[39m[22m:[1m[31m"[94m06[31m:[94m19[31m:[94m33[31m"[39m[22m,
+[1m[31m"errorDescription"[39m[22m: [1m[31m"You are unauthorized to access the requested resource"[39m[22m
+}
+
+[94mClass.CRM_AccountController.parseResponse[39m: line [94m69[39m, column [94m1[39m
+[94mClass.CRM_AccountController.getAccountList[39m: line [94m93[39m, column [94m1[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m481[39m ([94m481814263[39m)|CUMULATIVE_LIMIT_USAGE
+[94m02[39m:[94m19[39m:[94m33[39m.[94m481[39m ([94m481814263[39m)|LIMIT_USAGE_FOR_NS|(default)|
+  Number of SOQL queries: [94m2[39m out of [94m100[39m
+  Number of query rows: [94m11[39m out of [94m50000[39m
+  Number of SOSL queries: [94m0[39m out of [94m20[39m
+  Number of DML statements: [94m0[39m out of [94m150[39m
+  Number of Publish Immediate DML: [94m0[39m out of [94m150[39m
+  Number of DML rows: [94m0[39m out of [94m10000[39m
+  Maximum CPU time: [94m0[39m out of [94m10000[39m
+  Maximum heap size: [94m0[39m out of [94m6000000[39m
+  Number of callouts: [94m2[39m out of [94m100[39m
+  Number of Email Invocations: [94m0[39m out of [94m10[39m
+  Number of future calls: [94m0[39m out of [94m50[39m
+  Number of queueable jobs added to the queue: [94m0[39m out of [94m50[39m
+  Number of Mobile Apex push calls: [94m0[39m out of [94m10[39m
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m481[39m ([94m481814263[39m)|TOTAL_EMAIL_RECIPIENTS_QUEUED|[94m0[39m
+[94m02[39m:[94m19[39m:[94m33[39m.[94m481[39m ([94m481814263[39m)|STATIC_VARIABLE_LIST|
+  int:BYTES:[94m0[39m
+  int:BYTES:[94m0[39m
+  int:BYTES:[94m0[39m
+  byte[]:DigitOnes:[94m0[39m
+  byte[]:DigitTens:[94m0[39m
+  Boolean:FALSE:[94m0[39m
+  int:MAX_EXPONENT:[94m0[39m
+  double:MAX_VALUE:[94m0[39m
+  int:MAX_VALUE:[94m0[39m
+  long:MAX_VALUE:[94m0[39m
+  int:MIN_EXPONENT:[94m0[39m
+  double:MIN_NORMAL:[94m0[39m
+  double:MIN_VALUE:[94m0[39m
+  int:MIN_VALUE:[94m0[39m
+  long:MIN_VALUE:[94m0[39m
+  double:NEGATIVE_INFINITY:[94m0[39m
+  double:NaN:[94m0[39m
+  double:POSITIVE_INFINITY:[94m0[39m
+  int:PRECISION:[94m0[39m
+  int:SIZE:[94m0[39m
+  int:SIZE:[94m0[39m
+  int:SIZE:[94m0[39m
+  Boolean:TRUE:[94m0[39m
+  String:__sfdcInnerTypes:[94m0[39m
+  String:__sfdcProperties:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  String:_sfdcAdditionalCodeLocations:[94m0[39m
+  String:_sfdcSuppressedCodeLocations:[94m0[39m
+  String:_sfdcSuppressedCodeLocations:[94m0[39m
+  String:_static_CONTENT_TYPE:[94m0[39m
+  Integer:_static_LOG_MAX_LENGTH:[94m0[39m
+  Integer:_static_TIMEOUT_MS:[94m0[39m
+  String:_static_alg:[94m0[39m
+  String:_static_aud:[94m0[39m
+  String:_static_certificateName:[94m0[39m
+  String:_static_clientAssertionType:[94m0[39m
+  String:_static_grantType:[94m0[39m
+  String:_static_iss:[94m0[39m
+  String:_static_scope:[94m0[39m
+  String:_static_sub:[94m0[39m
+  String:_static_typ:[94m0[39m
+  String:_static_x5t:[94m0[39m
+  char[]:digits:[94m0[39m
+  long:serialVersionUID:[94m0[39m
+  long:serialVersionUID:[94m0[39m
+  long:serialVersionUID:[94m0[39m
+  long:serialVersionUID:[94m0[39m
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m481[39m ([94m481814263[39m)|CUMULATIVE_LIMIT_USAGE_END
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m484573666[39m)|CODE_UNIT_FINISHED|[94mCRM_AccountController.getAccountList[39m(String, String, List<String>, String, Boolean, List<String>, Integer, Integer, String, Boolean, Boolean)
+[94m02[39m:[94m19[39m:[94m33[39m.[94m484[39m ([94m484607242[39m)|CUMULATIVE_PROFILING_BEGIN
+[94m02[39m:[94m19[39m:[94m33[39m.[94m484[39m ([94m484607242[39m)|CUMULATIVE_PROFILING|SOQL operations|
+[94mClass.SCS_JWTAuthentication.getAccessToken[39m: line [94m20[39m, column [94m1[39m: [SELECT Attribute__c,Credential__c,Value__c FROM External_Credential__c where Credential__c='ulinc jwt assertion']: executed [94m1[39m time in [94m9[39m ms
+[94mClass.SCS_JWTAuthentication.getAccessToken[39m: line [94m21[39m, column [94m1[39m: [SELECT Attribute__c,Credential__c,Value__c FROM External_Credential__c where Credential__c='ulinc Access Token']: executed [94m1[39m time in [94m4[39m ms
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m484[39m ([94m484607242[39m)|CUMULATIVE_PROFILING|No profiling information for SOSL operations
+[94m02[39m:[94m19[39m:[94m33[39m.[94m484[39m ([94m484607242[39m)|CUMULATIVE_PROFILING|No profiling information for DML operations
+[94m02[39m:[94m19[39m:[94m33[39m.[94m484[39m ([94m484607242[39m)|CUMULATIVE_PROFILING|method invocations|
+External entry point: public static Map<String,ANY> getAccountList(String, String, List<String>, String, Boolean, List<String>, Integer, Integer, String, Boolean, Boolean): executed [94m1[39m time in [94m475[39m ms
+[94mClass.CRM_AccountController.getAccountList[39m: line [94m74[39m, column [94m1[39m: public static String getAccessToken(): executed [94m1[39m time in [94m245[39m ms
+[94mClass.SCS_JWTAuthentication.getAccessToken[39m: line [94m67[39m, column [94m1[39m: global [94mSystem.HttpResponse[39m send(ANY): executed [94m1[39m time in [94m219[39m ms
+[94mClass.CRM_AccountController.getAccountList[39m: line [94m92[39m, column [94m1[39m: public static [94mSystem.HttpResponse[39m doPost(String, String, Object): executed [94m1[39m time in [94m218[39m ms
+[94mClass.CRM_AccountController.doPost[39m: line [94m51[39m, column [94m1[39m: global [94mSystem.HttpResponse[39m send(ANY): executed [94m1[39m time in [94m216[39m ms
+[94mClass.SCS_JWTAuthentication.getAccessToken[39m: line [94m57[39m, column [94m1[39m: public static String generateClientAssertion(): executed [94m1[39m time in [94m7[39m ms
+[94mClass.SCS_JWTAuthentication.generateClientAssertion[39m: line [94m107[39m, column [94m1[39m: public static String generate(Map<String,ANY>, Map<String,ANY>): executed [94m1[39m time in [94m6[39m ms
+[94mClass.SCS_JWTAuthentication.generate[39m: line [94m124[39m, column [94m1[39m: public static Blob valueOf(String): executed [94m2[39m times in [94m5[39m ms
+[94mClass.CRM_AccountController.getAccountList[39m: line [94m75[39m, column [94m1[39m: public static String getEndpoint(String): executed [94m1[39m time in [94m4[39m ms
+[94mClass.SCS_Utility.getEndpoint[39m: line [94m125[39m, column [94m1[39m: global public static CEP_APIs__c getInstance(String): executed [94m1[39m time in [94m2[39m ms
+[94mClass.SCS_JWTAuthentication.calculateCertificateThumbprint[39m: line [94m140[39m, column [94m1[39m: global static Blob convertFromHex(String): executed [94m1[39m time in [94m1[39m ms
+
+[94m02[39m:[94m19[39m:[94m33[39m.[94m484[39m ([94m484607242[39m)|CUMULATIVE_PROFILING_END
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m505584952[39m)|CODE_UNIT_FINISHED|apex://CRM_AccountController/ACTION$getAccountList
+[94m02[39m:[94m19[39m:[94m33[39m.[94m0[39m ([94m505606285[39m)|EXECUTION_FINISHED
+

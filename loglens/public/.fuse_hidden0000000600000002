@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apex LogLens</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- tab bar -->
+  <div class="tabbar">
+    <div class="tab active" data-view="graph"><span class="ico">⬡</span> Execution Graph</div>
+    <div class="tab" data-view="tree"><span class="ico">⌗</span> Call Tree</div>
+    <div class="grow"></div>
+    <div class="tools">
+      <span class="chip" id="projectChip"><span class="dot"></span> project…</span>
+      <span class="chip" id="sfChip"><span class="dot"></span> sf CLI…</span>
+      <input type="file" id="fileInput" accept=".log,.txt" class="hidden" />
+      <button class="primary sm" id="openBtn">Load Log</button>
+      <button class="sm" id="clearBtn">Clear</button>
+    </div>
+  </div>
+
+  <!-- meta strip -->
+  <div class="metastrip" id="metastrip">
+    <span class="title" id="logName">No log loaded</span>
+    <span class="stat"><b id="mNodes">0</b> nodes</span>
+    <span class="stat"><b id="mTime">0</b> ms</span>
+    <span class="stat"><b id="mSoql">0</b> SOQL</span>
+    <span class="stat"><b id="mDml">0</b> DML</span>
+    <span class="stat"><b id="mExc">0</b> exceptions</span>
+    <span class="grow"></span>
+    <span class="searchbox"><input type="text" id="search" placeholder="Search class / method…" /></span>
+  </div>
+
+  <div class="layout">
+    <!-- left detail panel -->
+    <aside class="sidebar" id="sidebar">
+      <div class="side-sec">
+        <div class="side-title">Node Detail</div>
+        <div id="detailEmpty" class="mini">Select a node in the graph or flow to inspect its class, methods, timing and source.</div>
+        <div id="detailBody" class="hidden">
+          <div class="detail-name" id="dName">—</div>
+          <div class="detail-sub" id="dSub"></div>
+          <div class="kv" id="dKv"></div>
+        </div>
+      </div>
+      <div class="side-sec hidden" id="varsSec">
+        <div class="side-title" id="varsTitle">Methods on this node</div>
+        <div id="varsBody"></div>
+      </div>
+      <div class="side-sec hidden" id="srcSec">
+        <div class="side-title">Source</div>
+        <div id="srcStatus" class="src-status"></div>
+        <div id="srcCode"></div>
+      </div>
+      <div class="side-sec hidden" id="rawSec">
+        <div class="side-title">Raw log lines</div>
+        <div class="raw" id="rawBody"></div>
+      </div>
+    </aside>
+
+    <!-- right: graph + flow -->
+    <div class="right">
+      <!-- GRAPH (force) -->
+      <div class="view active" id="view-graph">
+        <div class="pane graph">
+          <div class="pane-head">
+            <span class="name">Execution Graph</span>
+            <span class="crumb" id="graphCrumb">— component &amp; class call map —</span>
+            <span class="grow"></span>
+            <button class="sm on" id="layoutBtn">Layered</button>
+              <button class="sm" id="platformBtn">Show platform</button>
+              <div class="zoomctl">
+              <button id="gZoomOut">−</button><button id="gZoomReset">⤢</button><button id="gZoomIn">+</button>
+            </div>
+          </div>
+          <div class="legend">
+            <span><i class="fill-lwc" style="background:#20406e"></i>LWC / entry</span>
+            <span><i style="background:#1d3a26"></i>Apex class</span>
+            <span><i style="background:#2a2440"></i>method</span>
+  

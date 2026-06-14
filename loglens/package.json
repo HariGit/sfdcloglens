@@ -1,0 +1,19 @@
+{
+  "name": "apex-loglens",
+  "version": "0.1.0",
+  "description": "Apex LogLens — parse and visualize Salesforce Apex debug logs interactively.",
+  "type": "module",
+  "bin": {
+    "loglens": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "serve": "node src/server/server.js",
+    "test": "node test/parser.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["salesforce", "apex", "debug-log", "visualization"],
+  "license": "MIT"
+}

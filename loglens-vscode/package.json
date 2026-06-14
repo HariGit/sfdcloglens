@@ -1,0 +1,34 @@
+{
+  "name": "apex-loglens",
+  "displayName": "Apex LogLens",
+  "description": "Visualize Salesforce Apex debug logs as an interactive execution graph, flow tree, and callout inspector.",
+  "version": "0.1.0",
+  "publisher": "sfdcloglens",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Visualization", "Debuggers", "Other"],
+  "keywords": ["salesforce", "apex", "debug log", "soql", "callout", "visualization"],
+  "galleryBanner": { "color": "#0a0d12", "theme": "dark" },
+  "repository": { "type": "git", "url": "https://github.com/REPLACE_WITH_YOUR_GH/apex-loglens.git" },
+  "bugs": { "url": "https://github.com/REPLACE_WITH_YOUR_GH/apex-loglens/issues" },
+  "homepage": "https://github.com/REPLACE_WITH_YOUR_GH/apex-loglens#readme",
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "apexLogLens.open", "title": "Apex LogLens: Visualize Debug Log", "icon": "$(graph)" }
+    ],
+    "menus": {
+      "editor/title": [
+        { "command": "apexLogLens.open", "when": "resourceExtname == .log", "group": "navigation" }
+      ],
+      "explorer/context": [
+        { "command": "apexLogLens.open", "when": "resourceExtname == .log", "group": "navigation@9" }
+      ],
+      "commandPalette": [
+        { "command": "apexLogLens.open" }
+      ]
+    }
+  }
+}
